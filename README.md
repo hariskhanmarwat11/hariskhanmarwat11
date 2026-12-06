@@ -1,13 +1,8 @@
-<p align="center">
-  <img src="./AI%20Engineer%20Training%20Banner.png" width="100%" />
-</p>
+&#x20;\<!-- AI Engineer GitHub Profile README -->
 
+\<p align="center">   \<img src="./AI%20Engineer%20Training%20Banner.png" width="100%" /> \</p>
 
-
-
-
-
-\<h1 align="center">Hi, I'm Haris Khan 👋\</h1>
+\<h1 align="center">Hi, I'm Haris Khan \</h1>
 
 \<h3 align="center">AI Engineer | Machine Learning | Deep Learning | LLMs & RAG\</h3>
 
@@ -75,5 +70,4 @@ AI Agents & Model Deployment
 \<p align="center">
 &#x20; \<i>Building. Learning. Innovating with AI.\</i>
 \</p>
-
 
