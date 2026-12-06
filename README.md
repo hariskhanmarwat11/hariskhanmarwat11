@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./AI%20Engineer%20Training%20Banner.png" width="100%" />
+</p>
 ## Hi there 👋
 
 <!--
