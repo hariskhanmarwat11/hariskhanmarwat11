@@ -46,11 +46,6 @@ AI Agents & Model Deployment
 
 ---
 
-<h2 align="center">🛠️ Technologies & Tools</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,react,js,html,css,git,github,vscode&theme=dark" />
-</p>
 
 ---
 
