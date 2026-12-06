@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./AI%20Engineer%20Training%20Banner.png" width="100%" />
 </p>
-## Hi there 👋
+
 
 <!--
 **hariskhanmarwat11/hariskhanmarwat11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
