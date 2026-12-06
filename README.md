@@ -16,3 +16,20 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+🛠️ Tech Stack
+Languages
+
+    
+
+MERN Stack
+
+   
+
+AI & Agents (Learning)
+
+  
+
+Tools & Platforms
+
+  
+
