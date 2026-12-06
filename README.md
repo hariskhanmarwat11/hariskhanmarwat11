@@ -19,35 +19,7 @@
 
 ---
 
-<h2 align="center">🚀 About Me</h2>
 
-<table>
-<tr>
-<td width="50%" align="center">
-<h3>🔭 CURRENTLY BUILDING</h3>
-AI-powered applications
-</td>
-<td width="50%" align="center">
-<h3>🌱 CURRENTLY LEARNING</h3>
-Deep Learning, PyTorch, LLMs & RAG
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-<h3>🎯 CORE FOCUS</h3>
-Machine Learning & AI Engineering
-</td>
-<td width="50%" align="center">
-<h3>⚡ EXPLORING</h3>
-AI Agents & Model Deployment
-</td>
-</tr>
-</table>
-
----
-
-
----
 
 <h2 align="center">📊 GitHub Statistics</h2>
 
