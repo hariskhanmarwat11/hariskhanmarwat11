@@ -21,15 +21,9 @@
 
 
 
-<h2 align="center">📊 GitHub Statistics</h2>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=hariskhanmarwat11&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=hariskhanmarwat11&theme=tokyonight&hide_border=true&background=0D1117" />
-</p>
+
 
 ---
 
